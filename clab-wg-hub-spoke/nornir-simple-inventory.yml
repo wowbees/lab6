@@ -1,0 +1,36 @@
+---
+branch-east:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.10
+branch-west:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.11
+host-east:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.12
+host-west:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.13
+hq-gw:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.14
+hq-server:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.15
+isp:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.9

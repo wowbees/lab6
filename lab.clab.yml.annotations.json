@@ -1,0 +1,64 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "scriptButtonAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "isp",
+      "position": {
+        "x": 300,
+        "y": 300
+      }
+    },
+    {
+      "id": "hq-gw",
+      "position": {
+        "x": 440,
+        "y": 380
+      }
+    },
+    {
+      "id": "branch-east",
+      "position": {
+        "x": 360,
+        "y": 460
+      }
+    },
+    {
+      "id": "branch-west",
+      "position": {
+        "x": 420,
+        "y": 180
+      }
+    },
+    {
+      "id": "hq-server",
+      "position": {
+        "x": 540,
+        "y": 520
+      }
+    },
+    {
+      "id": "host-east",
+      "position": {
+        "x": 520,
+        "y": 420
+      }
+    },
+    {
+      "id": "host-west",
+      "position": {
+        "x": 580,
+        "y": 160
+      }
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {
+    "nodeStyle": "boxed"
+  }
+}

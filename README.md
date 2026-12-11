@@ -1,7 +1,7 @@
 # HOW TO DEPLOY THE LAB
 
 ```bash
-sudo clab deploy -t lab.clab.yml
+sudo containerlab deploy -t lab.clab.yml --reconfigure
 ```
 
 # HOW TO DESTROY LAB
